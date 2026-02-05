@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100;200;300;400;500;600;700;800&family=Manrope:wght@200;300;400;500;600&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&family=Prata&family=Rubik+Moonrocks&family=Titan+One&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 80%;
+    margin: auto;
+}
+nav{
+    background: #191919;
+    height: 80px;
+}
+.navbar-list {
+    display: flex;
+    justify-content: space-between;
+}
+.navbar-list .logo-left img {
+    margin-top: 25px;
+}
+a {
+    text-decoration: none;
+    color: #fff;
+    font-size: small;
+    text-transform: uppercase;
+}
+.right {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 10px 0 10px;
+}
+.right li {
+    padding: 0 15px;
+    list-style: none;
+}
+.demo {
+    margin-top: 25px;
+}
+.hr {
+    opacity: 0.4;
+}
+#section-page {
+    background-color: #191919;
+    position: relative;
+    height: 686px;
+}
+.feature {
+    display: flex;
+
+}
+.feature .slide-left {
+    margin-top: 128px;
+    width: 40%;
+}
+.slide-left h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    letter-spacing: 7px;
+    color: #e9e9e9;
+    opacity:49.5%;
+    font-weight: 400;
+    line-height: 19px;
+    text-transform: uppercase;
+}
+.slide-left h1 {
+     letter-spacing: 2px;
+     line-height: 58px;
+     font-size: 58px;
+     font-weight: 700;
+     font-family: 'Manrope', sans-serif;
+     color: #ffffff;
+     margin-top: 40px;
+     text-transform: uppercase;
+
+}
+.slide-left p {
+    line-height: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+    margin-top: 24px;
+    color: #ffffff;
+}
+.btn {
+    text-decoration: none;
+    border: 1px solid  #D87D4A;
+    padding: 12px 25px;
+    margin-top: 40px;
+    background-color: #D87D4A;
+    width: 140px;
+}
+.btn:hover {
+    background-color: rgb(8, 8, 8);
+    color: #fff;
+}
+.slide-right img {
+    position: absolute;
+    width: 500px;
+    height: 609px;
+    left: 689px;
+    top: 0;
+}
+#section-two {
+    background: #fff;
+    position: relative;
+}
+.three-img {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 120px;
+}
+.box-img1 {
+    width: 350px;
+    height: 204px;
+    background-color: #f1f1f1;
+    border-radius: 7px;
+}
+.box-img1 img {
+    position: absolute;
+    top:-40%;
+    bottom: 83.6%;
+    left: 19.48%;
+    right: 32.29;
+    box-shadow: 0px -5px 5px -5px rgba(13, 13, 14, 0.6) inset;
+}
+.box-img1 h3 {
+    position: absolute;
+    text-align: center;
+    top: 116px;
+    left: 270px;
+    font-weight: 700;
+    font-family: 'Manrope', sans-serif;
+    text-transform: uppercase;
+}
+.box-img1 p{
+    position: absolute;
+    top: 156px;
+    left: 300px;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+    color: #000;
+    text-align: center;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+
+
+.box-img2 {
+    width: 350px;
+    height: 204px;
+    background-color: #f1f1f1;
+    border-radius: 7px;
+}
+.box-img2 img {
+    position: absolute;
+    top:-40%;
+    bottom: 83.6%;
+    left: 46.18%;
+    right: 32.29;
+    box-shadow: 0px -5px 5px -5px rgba(13, 13, 14, 0.6) inset;
+}
+.box-img2 h3 {
+    position: absolute;
+    text-align: center;
+    top: 116px;
+    left: 640px;
+    font-weight: 700;
+    font-family: 'Manrope', sans-serif;
+    text-transform: uppercase;
+}
+.box-img2 p{
+    position: absolute;
+    top: 156px;
+    left: 660px;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+    color: #000;
+    text-align: center;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+.box-img3 {
+    width: 350px;
+    height: 204px;
+    background-color: #f1f1f1;
+    border-radius: 7px;
+}
+.box-img3 img {
+    position: absolute;
+    top:-35%;
+    bottom: 83.6%;
+    left: 71.48%;
+    right: 32.29;
+    box-shadow: 0px -5px 5px -5px rgba(13, 13, 14, 0.6) inset;
+}
+.box-img3 h3 {
+    position: absolute;
+    text-align: center;
+    top: 116px;
+    left: 980px;
+    font-weight: 700;
+    font-family: 'Manrope', sans-serif;
+    text-transform: uppercase;
+}
+.box-img3 p{
+    position: absolute;
+    top: 156px;
+    left: 1010px;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+    color: #000;
+    text-align: center;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+#section-three {
+    position: relative;
+    z-index: 1;
+}
+.two-img {
+    background: #D87D4A;
+    width: 1070px;
+    height: 560px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    border-radius: 8px;
+}
+.left-photo img {
+    position: absolute;
+    left: 282px;
+    top: 124px;
+    z-index:0;
+}
+.right-photo {
+    margin-top: 133px;
+    margin-left:260px ;
+}
+.right-photo h1 {
+    font-weight: 700;
+    font-size: 56px;
+    font-family: 'Manrope', sans-serif;
+    color: #fff;
+    line-height: 58px;
+    text-transform: uppercase;
+}
+.right-photo p {
+    font-weight: 500;
+    font-size: 15px;
+    font-family: 'Manrope', sans-serif;
+    line-height: 25px;
+    color: #fff;
+    margin-top: 30px;
+}
+.btn1 {
+    text-decoration: none;
+    border: 1px solid  #020202;
+    padding: 12px 25px;
+    margin-top: 40px;
+    background-color: #131212;
+    width: 140px;
+}
+.btn1:hover {
+    background-color: #D87D4A;
+    border: 1px solid rgb(12, 11, 11);
+}
+#section-four {
+    margin-top: 30px;
+}
+.one-img {
+    display: flex;
+    background-color: #c9c7c7;
+    height: 306px;
+    border-radius: 8px;
+    width: 1070px;
+}
+.one-img.left-text {
+    height: 320px;
+}
+.one-img .left-text h1 {
+    margin-left: 126px;
+    margin-top: 101px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 38px;
+    letter-spacing: 2px;
+}
+.one-img .left-text .btn3 {
+    border: 1px solid #000;
+    padding: 12px 17px;
+    width: 145px;
+    margin-left: 125px;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+.one-img .left-text .btn3:hover {
+    background-color: #999;
+    color:#fff;
+    cursor: pointer;
+}
+.one-img .right-img img {
+    width: 700px;
+    height: 305px;
+     /* margin-left: 10px; */
+}
+.two-img-section {
+    display: flex;
+    margin-top: 40px;
+}
+.two-img-section .left-img img {
+    width: 540px;
+    height: 320px;
+    border-radius: 8px;
+    padding-right: 20px;
+}
+.right-img {
+    background: #f1f1f1;
+    width: 540px;
+    height: 320px;
+    border-radius: 8px;
+}
+.right-img  img {
+    width: 540px;
+    height: 320px;
+    border-radius: 8px;
+}
+.two-img-section .right-img h2{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    line-height: 38.4px;
+    letter-spacing: 3px;
+    font-size: 28px;
+    text-transform: uppercase;
+   margin-left: 120px;
+   margin-top: 80px;
+}
+.button3 {
+    margin-top: 40px;
+}
+.two-img-section .right-img .btn3 {
+    border: 1px solid #000;
+    padding: 12px 17px;
+    width: 145px;
+    margin-left: 125px;
+    margin-top: 40px;
+    text-transform: uppercase;
+    color: #000;
+}
+.two-img-section .right-img .btn3:hover {
+    background-color: #999;
+    color:#fff;
+    cursor: pointer;
+}
+.img-txt {
+    display: flex;
+}
+.img-txt .left-text h1 {
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 1.44px;
+    font-family: 'Manrope', sans-serif;
+    margin-top: 200px;
+    text-transform: uppercase;
+}
+.img-txt .left-text span {
+    color: #D87D4A;
+}
+.img-txt .left-text p {
+    width: 445px;
+    height:175px;
+    opacity: 50%;
+    font-family: 'Manrope', sans-serif;
+    line-height: 25px;
+    font-weight: 500;
+    font-size: 15px;
+    margin-top: 25px;
+}
+.img-txt .right-img-one img {
+    width: 510px;
+    height: 580px;
+    margin-top: 100px;
+    margin-left: 120px;
+    border-radius: 8px;
+}
+#footer {
+    background: #101010;
+    margin-top: 120px;
+}
+.footer-page {
+    display: flex;
+}
+.left-footer img {
+    margin-top: 50px;
+}
+.left-footer p {
+    width: 540px;
+    height: 100px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 25px;
+    color: #ffffff;
+    margin-top: 35px;
+    opacity: 50%;
+}
+.right-footer ul li {
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.right-footer a i {
+    margin-top: 150px;
+}
+.brend {
+    margin-left: 540px;
+}
+
